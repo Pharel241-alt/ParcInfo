@@ -1,7 +1,7 @@
 .banner {
   background: var(--caramel);
   border-radius: var(--radius-topbar);
-  padding: 26px 32px 28px;
+  padding: 28px 32px 34px;
   color: var(--blanc);
   display: flex;
   align-items: flex-start;
@@ -14,16 +14,23 @@
   flex: 1;
 }
 
+.banner__eyebrow {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 2px;
+}
+
 .banner__title {
   font-size: 32px;
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.2;
   letter-spacing: -0.5px;
   color: var(--blanc);
 }
 
 .banner__subtitle {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 14px;
   color: rgba(255, 255, 255, 0.92);
 }
