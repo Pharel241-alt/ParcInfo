@@ -3,6 +3,7 @@ import Layout from './components/layout/Layout'
 import { MENU_ADMIN } from './data/mock'
 import Connexion from './pages/Connexion'
 import Equipements from './pages/Equipements'
+import FicheEquipement from './pages/FicheEquipement'
 import MotDePasseOublie from './pages/MotDePasseOublie'
 import TableauDeBord from './pages/TableauDeBord'
 
@@ -14,6 +15,7 @@ function App() {
       <Route element={<Layout menu={MENU_ADMIN} />}>
         <Route path="/" element={<TableauDeBord />} />
         <Route path="/equipements" element={<Equipements />} />
+        <Route path="/equipements/:code" element={<FicheEquipement />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
