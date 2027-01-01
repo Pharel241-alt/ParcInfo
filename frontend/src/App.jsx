@@ -12,6 +12,7 @@ import FicheEquipement from './pages/FicheEquipement'
 import Interventions from './pages/Interventions'
 import MonMateriel from './pages/MonMateriel'
 import Notifications from './pages/Notifications'
+import QrCode from './pages/QrCode'
 import MotDePasseOublie from './pages/MotDePasseOublie'
 import TableauDeBord from './pages/TableauDeBord'
 import TraiterIntervention from './pages/TraiterIntervention'
@@ -26,6 +27,7 @@ function App() {
         <Route path="/" element={<TableauDeBord />} />
         <Route path="/equipements" element={<Equipements />} />
         <Route path="/equipements/nouveau" element={<AjouterEquipement />} />
+        <Route path="/equipements/:code/qr" element={<QrCode />} />
         <Route path="/equipements/:code" element={<FicheEquipement />} />
         <Route path="/affectations" element={<Affectations />} />
         <Route path="/pannes" element={<DeclarerPanne />} />
