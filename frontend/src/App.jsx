@@ -4,6 +4,7 @@ import { MENU_ADMIN, MENU_INTERVENTION } from './data/mock'
 import Affectations from './pages/Affectations'
 import AjouterEquipement from './pages/AjouterEquipement'
 import Connexion from './pages/Connexion'
+import CreerCompte from './pages/CreerCompte'
 import DeclarerPanne from './pages/DeclarerPanne'
 import Equipements from './pages/Equipements'
 import FicheEquipement from './pages/FicheEquipement'
@@ -11,6 +12,7 @@ import Interventions from './pages/Interventions'
 import MotDePasseOublie from './pages/MotDePasseOublie'
 import TableauDeBord from './pages/TableauDeBord'
 import TraiterIntervention from './pages/TraiterIntervention'
+import Utilisateurs from './pages/Utilisateurs'
 
 function App() {
   return (
@@ -25,6 +27,8 @@ function App() {
         <Route path="/affectations" element={<Affectations />} />
         <Route path="/pannes" element={<DeclarerPanne />} />
         <Route path="/interventions" element={<Interventions />} />
+        <Route path="/utilisateurs" element={<Utilisateurs />} />
+        <Route path="/utilisateurs/nouveau" element={<CreerCompte />} />
       </Route>
       <Route element={<Layout menu={MENU_INTERVENTION} />}>
         <Route path="/interventions/:code" element={<TraiterIntervention />} />

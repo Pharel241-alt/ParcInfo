@@ -1,0 +1,134 @@
+.banner--users .banner__right {
+  align-self: center;
+}
+
+.banner__action {
+  height: 42px;
+  padding: 0 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: -4px;
+}
+
+.user-row {
+  display: grid;
+  grid-template-columns: 44px 260px 260px minmax(0, 1fr) 122px 122px;
+  align-items: center;
+  gap: 18px;
+  padding: 0 22px;
+  min-height: 84px;
+  background: var(--blanc);
+  border-radius: 16px;
+  box-shadow: var(--shadow-row);
+}
+
+.user-row__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--thumb-bg);
+  color: var(--caramel);
+  font-size: 16px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-row__name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--noir);
+}
+
+.user-row__role {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--caramel);
+}
+
+.user-row__service {
+  font-size: 14px;
+  color: var(--gris);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.user-row__btn {
+  height: 44px;
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Créer un compte */
+.create-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 600px;
+  background: var(--blanc);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(234, 230, 226, 0.45);
+  padding: 28px 32px 30px;
+}
+
+.roles-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.role-chip {
+  height: 46px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: filter 0.15s ease;
+}
+
+.role-chip:hover {
+  filter: brightness(0.97);
+}
+
+.role-chip--mint {
+  background: var(--tint-mint);
+  color: #2E7D74;
+}
+
+.role-chip--green {
+  background: #DCF1E3;
+  color: #2F7D5B;
+}
+
+.role-chip--lavender {
+  background: var(--tint-lavender);
+  color: #5B3F86;
+}
+
+.role-chip--cream {
+  background: var(--tint-cream);
+  color: #8A5A1E;
+}
+
+@media (max-width: 900px) {
+  .roles-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1150px) {
+  .user-row {
+    grid-template-columns: 44px 1fr;
+    padding: 16px 20px;
+    row-gap: 8px;
+  }
+}
