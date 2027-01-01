@@ -1,0 +1,118 @@
+.kanban {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.kanban__col {
+  background: var(--blanc);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(234, 230, 226, 0.45);
+  padding: 24px;
+  min-height: 0;
+}
+
+.kanban__head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.kanban__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.kanban__dot--red {
+  background: var(--rouge);
+}
+
+.kanban__dot--caramel {
+  background: var(--caramel);
+}
+
+.kanban__dot--green {
+  background: var(--vert);
+}
+
+.kanban__title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: var(--noir);
+}
+
+.kanban__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.k-item {
+  background: var(--field-bg);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.k-item__code {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  color: var(--noir);
+}
+
+.k-item__desc {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--gris);
+}
+
+.k-item__foot {
+  margin-top: 18px;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.k-item__status {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--caramel);
+}
+
+.k-item__btn {
+  height: 42px;
+  padding: 0 26px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Traiter une intervention */
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.traitement__rule {
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--blanc);
+}
+
+@media (max-width: 1150px) {
+  .kanban {
+    grid-template-columns: 1fr;
+  }
+}
