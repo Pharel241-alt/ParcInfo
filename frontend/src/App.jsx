@@ -1,6 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/layout/Layout'
-import { MENU_ADMIN, MENU_INTERVENTION } from './data/mock'
+import { MENU_ADMIN, MENU_EMPLOYE, MENU_INTERVENTION } from './data/mock'
 import Affectations from './pages/Affectations'
 import AjouterEquipement from './pages/AjouterEquipement'
 import Connexion from './pages/Connexion'
@@ -9,6 +9,7 @@ import DeclarerPanne from './pages/DeclarerPanne'
 import Equipements from './pages/Equipements'
 import FicheEquipement from './pages/FicheEquipement'
 import Interventions from './pages/Interventions'
+import MonMateriel from './pages/MonMateriel'
 import MotDePasseOublie from './pages/MotDePasseOublie'
 import TableauDeBord from './pages/TableauDeBord'
 import TraiterIntervention from './pages/TraiterIntervention'
@@ -32,6 +33,9 @@ function App() {
       </Route>
       <Route element={<Layout menu={MENU_INTERVENTION} />}>
         <Route path="/interventions/:code" element={<TraiterIntervention />} />
+      </Route>
+      <Route element={<Layout menu={MENU_EMPLOYE} />}>
+        <Route path="/mon-materiel" element={<MonMateriel />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
