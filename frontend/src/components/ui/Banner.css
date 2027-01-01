@@ -1,0 +1,35 @@
+.banner {
+  background: var(--caramel);
+  border-radius: var(--radius-topbar);
+  padding: 26px 32px 28px;
+  color: var(--blanc);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.banner__main {
+  min-width: 0;
+  flex: 1;
+}
+
+.banner__title {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: var(--blanc);
+}
+
+.banner__subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.banner__right {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}

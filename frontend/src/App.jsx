@@ -1,11 +1,14 @@
-import Layout from './components/layout/Layout'
-import { currentUser, menuItems } from './data/mock'
+import { Navigate, Route, Routes } from 'react-router-dom'
+import Connexion from './pages/Connexion'
+import MotDePasseOublie from './pages/MotDePasseOublie'
 
 function App() {
   return (
-    <Layout menuItems={menuItems} user={currentUser} topbarTitle="Gestion du parc informatique">
-      <div />
-    </Layout>
+    <Routes>
+      <Route path="/connexion" element={<Connexion />} />
+      <Route path="/mot-de-passe-oublie" element={<MotDePasseOublie />} />
+      <Route path="*" element={<Navigate to="/connexion" replace />} />
+    </Routes>
   )
 }
 

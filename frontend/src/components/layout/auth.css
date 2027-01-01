@@ -1,0 +1,156 @@
+.auth {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  padding: 16px;
+  background: var(--fond);
+}
+
+.auth__panel {
+  background: var(--noir);
+  border-radius: var(--radius-menu);
+  color: var(--blanc);
+  padding: 40px 54px 60px;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 32px);
+}
+
+.auth__brand {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  color: var(--blanc);
+  align-self: flex-start;
+}
+
+.auth__hero {
+  margin-top: auto;
+  margin-bottom: auto;
+  padding-top: 10vh;
+}
+
+.auth__hero-title {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.16;
+  letter-spacing: -0.8px;
+  color: var(--blanc);
+}
+
+.auth__hero-title span {
+  display: block;
+}
+
+.auth__hero-subtitle {
+  margin-top: 22px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.auth__bar {
+  display: block;
+  width: 80px;
+  height: 7px;
+  margin-top: 38px;
+  border-radius: 4px;
+  background: var(--caramel);
+}
+
+.auth__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 32px;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 412px;
+}
+
+.auth-form__title {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.8px;
+  color: var(--noir);
+}
+
+.auth-form__subtitle {
+  margin-top: 10px;
+  font-size: 16px;
+  color: var(--gris);
+}
+
+.auth-form__field {
+  margin-top: 34px;
+}
+
+.auth-form__field + .auth-form__field {
+  margin-top: 28px;
+}
+
+.auth-form__label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--gris);
+}
+
+.auth-form__input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  color: var(--noir);
+  outline: none;
+}
+
+.auth-form__input:focus {
+  color: var(--noir);
+}
+
+.auth-form__submit {
+  margin-top: 42px;
+}
+
+.auth-form__link {
+  display: inline-block;
+  margin-top: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--caramel);
+}
+
+.auth-form__link:hover {
+  text-decoration: underline;
+}
+
+.auth-form__link--violet {
+  color: #6C3F9E;
+}
+
+@media (max-width: 900px) {
+  .auth {
+    grid-template-columns: 1fr;
+  }
+
+  .auth__panel {
+    min-height: 320px;
+    padding: 28px;
+  }
+
+  .auth__hero {
+    padding-top: 24px;
+  }
+
+  .auth__hero-title {
+    font-size: 32px;
+  }
+}

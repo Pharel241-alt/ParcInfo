@@ -11,44 +11,63 @@
   white-space: nowrap;
 }
 
-.badge--neutral {
+/* Variante douce (badges de tableau) */
+.badge--soft.badge--neutral {
   background: rgba(141, 133, 128, 0.14);
   color: var(--gris);
 }
 
-.badge--caramel {
+.badge--soft.badge--caramel {
   background: var(--caramel-soft);
   color: var(--caramel);
 }
 
-.badge--green {
+.badge--soft.badge--green {
   background: var(--vert-soft);
   color: var(--vert);
 }
 
-.badge--red {
+.badge--soft.badge--red {
   background: var(--rouge-soft);
   color: var(--rouge);
 }
 
-.badge--amber {
-  background: var(--ambre-soft);
-  color: #C9851F;
+.badge--soft.badge--amber {
+  background: #FBF1D6;
+  color: #8A5A1E;
 }
 
-.badge--blue {
-  background: var(--bleu-soft);
-  color: var(--bleu);
+.badge--soft.badge--blue {
+  background: #EDF2F8;
+  color: #5B7FB8;
 }
 
-.badge--dark {
-  background: var(--noir);
+/* Variante pleine (badges de statut) */
+.badge--solid {
+  min-width: 132px;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.badge--solid.badge--caramel {
+  background: var(--caramel);
   color: var(--blanc);
 }
 
-.badge__dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
+.badge--solid.badge--red {
+  background: var(--rouge);
+  color: var(--blanc);
+}
+
+.badge--solid.badge--green {
+  background: var(--vert);
+  color: var(--blanc);
+}
+
+.badge--solid.badge--dark {
+  background: var(--noir);
+  color: var(--blanc);
 }

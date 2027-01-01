@@ -11,7 +11,7 @@ function Card({ children, title, action, className = '', padding = true, ...prop
           {action ? <div className="card__action">{action}</div> : null}
         </div>
       )}
-      <div className="card__body">{children}</div>
+      {children}
     </div>
   )
 }

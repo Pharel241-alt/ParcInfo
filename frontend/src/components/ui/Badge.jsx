@@ -1,16 +1,9 @@
 import './Badge.css'
 
-function Badge({ children, tone = 'neutral', dot = false, className = '' }) {
-  const classes = ['badge', `badge--${tone}`, dot ? 'badge--dot' : '', className]
-    .filter(Boolean)
-    .join(' ')
+function Badge({ children, tone = 'neutral', variant = 'soft', className = '' }) {
+  const classes = ['badge', `badge--${variant}`, `badge--${tone}`, className].filter(Boolean).join(' ')
 
-  return (
-    <span className={classes}>
-      {dot && <span className="badge__dot" aria-hidden="true" />}
-      {children}
-    </span>
-  )
+  return <span className={classes}>{children}</span>
 }
 
 export default Badge
