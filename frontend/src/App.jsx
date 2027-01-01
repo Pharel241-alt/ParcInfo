@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/layout/Layout'
 import { MENU_ADMIN } from './data/mock'
 import Connexion from './pages/Connexion'
+import Equipements from './pages/Equipements'
 import MotDePasseOublie from './pages/MotDePasseOublie'
 import TableauDeBord from './pages/TableauDeBord'
 
@@ -12,6 +13,7 @@ function App() {
       <Route path="/mot-de-passe-oublie" element={<MotDePasseOublie />} />
       <Route element={<Layout menu={MENU_ADMIN} />}>
         <Route path="/" element={<TableauDeBord />} />
+        <Route path="/equipements" element={<Equipements />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
