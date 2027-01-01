@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/layout/Layout'
 import { MENU_ADMIN } from './data/mock'
+import Affectations from './pages/Affectations'
 import AjouterEquipement from './pages/AjouterEquipement'
 import Connexion from './pages/Connexion'
 import Equipements from './pages/Equipements'
@@ -18,6 +19,7 @@ function App() {
         <Route path="/equipements" element={<Equipements />} />
         <Route path="/equipements/nouveau" element={<AjouterEquipement />} />
         <Route path="/equipements/:code" element={<FicheEquipement />} />
+        <Route path="/affectations" element={<Affectations />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
