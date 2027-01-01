@@ -11,6 +11,7 @@ import Equipements from './pages/Equipements'
 import FicheEquipement from './pages/FicheEquipement'
 import Interventions from './pages/Interventions'
 import MonMateriel from './pages/MonMateriel'
+import Notifications from './pages/Notifications'
 import MotDePasseOublie from './pages/MotDePasseOublie'
 import TableauDeBord from './pages/TableauDeBord'
 import TraiterIntervention from './pages/TraiterIntervention'
@@ -32,6 +33,7 @@ function App() {
         <Route path="/utilisateurs" element={<Utilisateurs />} />
         <Route path="/utilisateurs/nouveau" element={<CreerCompte />} />
         <Route path="/categories" element={<Categories />} />
+        <Route path="/notifications" element={<Notifications />} />
       </Route>
       <Route element={<Layout menu={MENU_INTERVENTION} />}>
         <Route path="/interventions/:code" element={<TraiterIntervention />} />

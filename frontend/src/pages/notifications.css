@@ -1,0 +1,75 @@
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: -4px;
+}
+
+.notif-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 122px;
+  align-items: center;
+  gap: 18px;
+  min-height: 84px;
+  padding: 14px 20px 14px 34px;
+  background: var(--blanc);
+  border-radius: 16px;
+  box-shadow: var(--shadow-row);
+  overflow: hidden;
+}
+
+.notif-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--notif-color);
+}
+
+.notif-row__dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--notif-color);
+}
+
+.notif-row__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--noir);
+}
+
+.notif-row__details {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--gris);
+}
+
+.notif-row__btn {
+  height: 44px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+
+.notif-row--red {
+  --notif-color: var(--rouge);
+}
+
+.notif-row--green {
+  --notif-color: var(--vert);
+}
+
+.notif-row--amber {
+  --notif-color: var(--ambre);
+}
+
+.notif-row--violet {
+  --notif-color: var(--violet);
+}
+
+.notif-row--teal {
+  --notif-color: var(--teal);
+}
