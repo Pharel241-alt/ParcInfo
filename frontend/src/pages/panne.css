@@ -1,0 +1,118 @@
+.panne {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 366px;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.panne__card {
+  display: flex;
+  flex-direction: column;
+  background: var(--blanc);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(234, 230, 226, 0.45);
+  padding: 28px 32px 26px;
+}
+
+.panne__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.priority-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.priority-btn {
+  min-width: 118px;
+  height: 42px;
+  padding: 0 24px;
+  border-radius: 12px;
+  background: var(--field-bg);
+  color: var(--noir);
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.priority-btn:hover {
+  background: #F1ECE8;
+}
+
+.priority-btn--red,
+.priority-btn--red:hover {
+  background: var(--rouge);
+  color: var(--blanc);
+}
+
+.panne__description .field__control {
+  min-height: 138px;
+}
+
+.file-field {
+  display: flex;
+  align-items: center;
+  height: 46px;
+  padding: 0 18px;
+  border-radius: 12px;
+  background: var(--field-bg);
+  font-size: 14px;
+  color: var(--noir);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.file-field:hover {
+  background: #F1ECE8;
+}
+
+.panne__actions {
+  margin-top: auto;
+  padding-top: 28px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.panne__actions .btn {
+  min-width: 168px;
+  height: 46px;
+}
+
+.panne__aside {
+  align-self: start;
+  background: var(--caramel);
+  border-radius: var(--radius-card);
+  color: var(--blanc);
+  padding: 24px 28px 28px;
+}
+
+.panne__aside-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.panne__steps {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--blanc);
+}
+
+@media (max-width: 1150px) {
+  .panne {
+    grid-template-columns: 1fr;
+  }
+}

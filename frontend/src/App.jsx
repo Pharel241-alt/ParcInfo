@@ -4,6 +4,7 @@ import { MENU_ADMIN } from './data/mock'
 import Affectations from './pages/Affectations'
 import AjouterEquipement from './pages/AjouterEquipement'
 import Connexion from './pages/Connexion'
+import DeclarerPanne from './pages/DeclarerPanne'
 import Equipements from './pages/Equipements'
 import FicheEquipement from './pages/FicheEquipement'
 import MotDePasseOublie from './pages/MotDePasseOublie'
@@ -20,6 +21,7 @@ function App() {
         <Route path="/equipements/nouveau" element={<AjouterEquipement />} />
         <Route path="/equipements/:code" element={<FicheEquipement />} />
         <Route path="/affectations" element={<Affectations />} />
+        <Route path="/pannes" element={<DeclarerPanne />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
