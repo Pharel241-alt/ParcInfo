@@ -3,6 +3,7 @@ import Layout from './components/layout/Layout'
 import { MENU_ADMIN, MENU_EMPLOYE, MENU_INTERVENTION } from './data/mock'
 import Affectations from './pages/Affectations'
 import AjouterEquipement from './pages/AjouterEquipement'
+import Categories from './pages/Categories'
 import Connexion from './pages/Connexion'
 import CreerCompte from './pages/CreerCompte'
 import DeclarerPanne from './pages/DeclarerPanne'
@@ -30,6 +31,7 @@ function App() {
         <Route path="/interventions" element={<Interventions />} />
         <Route path="/utilisateurs" element={<Utilisateurs />} />
         <Route path="/utilisateurs/nouveau" element={<CreerCompte />} />
+        <Route path="/categories" element={<Categories />} />
       </Route>
       <Route element={<Layout menu={MENU_INTERVENTION} />}>
         <Route path="/interventions/:code" element={<TraiterIntervention />} />
