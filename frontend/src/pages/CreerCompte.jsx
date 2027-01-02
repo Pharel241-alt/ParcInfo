@@ -29,7 +29,7 @@ function CreerCompte() {
             <option>Direction</option>
             <option>Ressources humaines</option>
           </Field>
-          <Field label="Mot de passe provisoire" id="cc-password" type="password" defaultValue="motdepasse" />
+          <Field label="Mot de passe provisoire" id="cc-password" type="password" defaultValue="password" />
 
           <div className="field field--full">
             <span className="field__label">Rôle</span>

@@ -1,7 +1,7 @@
 import { Link, useNavigate } from 'react-router-dom'
 import Badge from '../components/ui/Badge'
 import Button from '../components/ui/Button'
-import { MonitorIcon } from '../components/ui/Icons'
+import { MonitorHeroIcon, MonitorIcon } from '../components/ui/Icons'
 import { equipementDetail } from '../data/mock'
 import './fiche.css'
 
@@ -17,7 +17,7 @@ function FicheEquipement() {
         </Link>
 
         <div className="fiche__media">
-          <MonitorIcon size={200} />
+          <MonitorHeroIcon size={216} />
         </div>
 
         <h1 className="fiche__name">{eq.nom}</h1>

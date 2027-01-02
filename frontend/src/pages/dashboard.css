@@ -1,9 +1,14 @@
 .banner--dashboard {
+  padding-top: 27px;
   padding-bottom: 0;
 }
 
+.banner--dashboard .banner__title {
+  font-size: 31px;
+}
+
 .banner--dashboard .banner__main {
-  padding-bottom: 30px;
+  padding-bottom: 40px;
 }
 
 .banner--dashboard .banner__right {
@@ -11,16 +16,20 @@
 }
 
 .dashboard__declare {
-  margin-top: 26px;
+  margin-top: 66px;
+  height: 40px;
+  padding: 0 26px;
+  font-size: 13px;
   font-weight: 700;
 }
 
 .alert-card {
-  width: 460px;
-  background: rgba(27, 23, 21, 0.13);
+  width: 484px;
+  background: #A9633A;
   border-radius: 16px;
-  padding: 20px 24px 22px;
-  margin-bottom: -16px;
+  padding: 23px 28px 12px;
+  margin-top: 1px;
+  margin-bottom: 0;
 }
 
 .alert-card__label {
@@ -33,18 +42,18 @@
 
 .alert-card__title {
   margin-top: 8px;
-  font-size: 25px;
+  font-size: 26px;
   font-weight: 700;
   line-height: 1.2;
-  letter-spacing: -0.3px;
+  letter-spacing: 0;
   color: var(--blanc);
-  max-width: 320px;
+  max-width: 250px;
 }
 
 .alert-card__btn {
-  margin-top: 16px;
+  margin-top: 19px;
   height: 40px;
-  padding: 0 22px;
+  padding: 0 40px;
   font-weight: 600;
 }
 
@@ -52,17 +61,17 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
-  margin-top: 6px;
+  margin-top: 10px;
 }
 
 .stat-card {
   border-radius: 20px;
-  padding: 20px 22px;
+  padding: 22px 24px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: 12px;
-  min-height: 104px;
+  min-height: 126px;
   box-shadow: var(--shadow-row);
 }
 
@@ -83,14 +92,14 @@
 }
 
 .stat-card__label {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--gris);
 }
 
 .stat-card__value {
-  margin-top: 8px;
-  font-size: 34px;
+  margin-top: 10px;
+  font-size: 44px;
   font-weight: 800;
   line-height: 1;
   color: var(--noir);
@@ -114,7 +123,7 @@
 }
 
 .recent {
-  margin-top: 4px;
+  margin-top: 17px;
 }
 
 .recent__title {
@@ -125,10 +134,10 @@
 }
 
 .recent__list {
-  margin-top: 14px;
+  margin-top: 20px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 17px;
 }
 
 .recent-row {

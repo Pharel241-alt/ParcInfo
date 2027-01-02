@@ -1,18 +1,17 @@
 .notif-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  margin-top: -4px;
+  gap: 16px;
 }
 
 .notif-row {
   position: relative;
   display: grid;
-  grid-template-columns: 40px minmax(0, 1fr) 122px;
+  grid-template-columns: 40px minmax(0, 1fr) 125px;
   align-items: center;
-  gap: 18px;
-  min-height: 84px;
-  padding: 14px 20px 14px 34px;
+  gap: 20px;
+  min-height: 76px;
+  padding: 12px 20px 12px 32px;
   background: var(--blanc);
   border-radius: 16px;
   box-shadow: var(--shadow-row);
@@ -25,7 +24,8 @@
   left: 0;
   top: 0;
   bottom: 0;
-  width: 5px;
+  width: 8px;
+  border-radius: 4px;
   background: var(--notif-color);
 }
 
@@ -55,11 +55,11 @@
 }
 
 .notif-row--red {
-  --notif-color: var(--rouge);
+  --notif-color: #B8433D;
 }
 
 .notif-row--green {
-  --notif-color: var(--vert);
+  --notif-color: #2F7D57;
 }
 
 .notif-row--amber {

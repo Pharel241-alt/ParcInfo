@@ -8,13 +8,14 @@ export const MENU_ADMIN = [
 ]
 
 export const MENU_INTERVENTION = [
-  ...MENU_ADMIN,
+  { key: 'dashboard', label: 'Tableau de bord', to: '/' },
+  { key: 'interventions', label: 'Interventions', to: '/interventions', match: ['/interventions'] },
   { key: 'mon-materiel', label: 'Mon matériel', to: '/mon-materiel' },
 ]
 
 export const MENU_EMPLOYE = [
   { key: 'mon-materiel', label: 'Mon matériel', to: '/mon-materiel', match: ['/mon-materiel'] },
-  { key: 'mes-pannes', label: 'Mes pannes', to: '/mon-materiel' },
+  { key: 'mes-pannes', label: 'Mes pannes', to: '/mon-materiel', match: ['/mes-pannes'] },
 ]
 
 export const stats = [

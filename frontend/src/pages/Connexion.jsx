@@ -14,6 +14,7 @@ function Connexion() {
     <AuthShell
       titleLines={['Gérez votre parc', 'informatique', 'simplement.']}
       subtitle="Inventaire, affectations, pannes et maintenance."
+      className="auth--login"
     >
       <h1 className="auth-form__title">Connexion</h1>
       <p className="auth-form__subtitle">Accédez à votre espace</p>
@@ -40,7 +41,7 @@ function Connexion() {
             id="password"
             type="password"
             className="auth-form__input"
-            defaultValue="motdepasse"
+            defaultValue="password"
             autoComplete="current-password"
           />
         </div>

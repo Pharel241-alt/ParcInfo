@@ -50,7 +50,7 @@ function DeclarerPanne() {
               className="panne__description"
             />
 
-            <div className="field">
+            <div className="field panne__file">
               <span className="field__label">Capture ou photo</span>
               <label className="file-field">
                 <span>+ Joindre un fichier</span>

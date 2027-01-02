@@ -13,7 +13,7 @@ function TraiterIntervention() {
       <Banner title="Intervention · PC-014" subtitle="Écran noir · Priorité urgente · En cours" />
 
       <div className="panne">
-        <form className="panne__card" onSubmit={(event) => event.preventDefault()}>
+        <form className="panne__card traitement" onSubmit={(event) => event.preventDefault()}>
           <div className="panne__fields">
             <Field label="Technicien" id="int-technicien" defaultValue="Technicien A" />
 

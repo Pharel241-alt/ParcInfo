@@ -1,7 +1,7 @@
 .fiche {
   flex: 1;
   display: grid;
-  grid-template-columns: 438px minmax(0, 1fr);
+  grid-template-columns: 440px minmax(0, 1fr);
   gap: 24px;
   align-items: stretch;
 }
@@ -10,7 +10,7 @@
   background: var(--noir);
   border-radius: var(--radius-menu);
   color: var(--blanc);
-  padding: 26px 34px 28px;
+  padding: 30px 32px 16px;
   display: flex;
   flex-direction: column;
   min-height: calc(100vh - 32px);
@@ -29,8 +29,8 @@
 }
 
 .fiche__media {
-  margin-top: 22px;
-  height: 331px;
+  margin-top: 24px;
+  height: 320px;
   border-radius: 16px;
   background: var(--noir-soft);
   color: var(--caramel);
@@ -40,8 +40,8 @@
 }
 
 .fiche__name {
-  margin-top: 26px;
-  font-size: 30px;
+  margin-top: 30px;
+  font-size: 29px;
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.5px;
@@ -49,20 +49,21 @@
 }
 
 .fiche__meta {
-  margin-top: 6px;
-  font-size: 15px;
+  margin-top: 8px;
+  font-size: 14px;
   color: #B4ACA6;
 }
 
 .fiche__badge {
-  margin-top: 22px;
+  margin-top: 18px;
   align-self: flex-start;
   min-width: 110px;
-  height: 42px;
+  height: 40px;
 }
 
 .fiche__actions {
   margin-top: auto;
+  margin-right: -10px;
   padding-top: 24px;
   display: flex;
   flex-direction: column;
@@ -72,18 +73,22 @@
 .fiche__actions-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  gap: 12px;
 }
 
 .fiche__actions-row--top {
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 190px 1fr 1fr;
 }
 
 .fiche__actions .btn {
-  height: 46px;
+  height: 40px;
   padding: 0 10px;
   font-size: 13px;
   font-weight: 600;
+}
+
+.fiche__actions .btn--dark {
+  background: var(--noir-soft);
 }
 
 .fiche__right {
@@ -96,36 +101,36 @@
   background: var(--blanc);
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
-  padding: 28px 32px 32px;
+  padding: 22px 28px 28px;
 }
 
 .fiche-card__title {
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.2px;
   color: var(--noir);
 }
 
 .fiche-card__rows {
-  margin-top: 18px;
+  margin-top: 22px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .info-row {
-  display: flex;
+  display: grid;
+  grid-template-columns: 327.5px minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 52px;
-  padding: 0 20px;
+  gap: 0;
+  min-height: 44px;
+  padding: 8px 17px;
   border-radius: 12px;
   background: var(--field-bg);
 }
 
 .info-row__label {
-  font-size: 14px;
+  font-size: 13px;
   color: var(--gris);
 }
 
@@ -133,14 +138,14 @@
   font-size: 14px;
   font-weight: 700;
   color: var(--noir);
-  text-align: right;
+  text-align: left;
 }
 
 .affect-card {
-  margin-top: 24px;
+  margin-top: 20px;
   background: var(--caramel);
   border-radius: var(--radius-card);
-  padding: 26px 28px 28px;
+  padding: 20px 28px 28px;
   color: var(--blanc);
 }
 
@@ -153,29 +158,29 @@
 }
 
 .affect-card__name {
-  margin-top: 10px;
-  font-size: 26px;
+  margin-top: 8px;
+  font-size: 28px;
   font-weight: 700;
   letter-spacing: -0.3px;
   line-height: 1.15;
 }
 
 .affect-card__details {
-  margin-top: 8px;
+  margin-top: 6px;
   font-size: 13px;
   color: rgba(255, 255, 255, 0.92);
 }
 
 .fiche__history-title {
-  margin-top: 28px;
-  font-size: 20px;
+  margin-top: 24px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.2px;
   color: var(--noir);
 }
 
 .fiche__history {
-  margin-top: 14px;
+  margin-top: 18px;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -184,12 +189,18 @@
 .history-row {
   display: flex;
   align-items: center;
-  gap: 16px;
-  min-height: 76px;
-  padding: 14px 16px;
+  gap: 15px;
+  min-height: 72px;
+  padding: 10px 12px;
   border-radius: 16px;
   background: var(--blanc);
   box-shadow: var(--shadow-row);
+}
+
+.history-row .thumb {
+  width: 52px;
+  height: 52px;
+  background: #F3E3D7;
 }
 
 .history-row__title {

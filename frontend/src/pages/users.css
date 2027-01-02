@@ -1,28 +1,29 @@
 .banner--users .banner__right {
-  align-self: center;
+  align-self: flex-start;
+  margin-top: 15px;
 }
 
 .banner__action {
-  height: 42px;
+  min-width: 164px;
+  height: 40px;
   padding: 0 24px;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
 }
 
 .users-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  margin-top: -4px;
+  gap: 16px;
 }
 
 .user-row {
   display: grid;
-  grid-template-columns: 44px 260px 260px minmax(0, 1fr) 122px 122px;
+  grid-template-columns: 44px 284px 243px minmax(0, 1fr) 122px 122px;
   align-items: center;
   gap: 18px;
   padding: 0 22px;
-  min-height: 84px;
+  min-height: 78px;
   background: var(--blanc);
   border-radius: 16px;
   box-shadow: var(--shadow-row);
@@ -73,22 +74,26 @@
 .create-card {
   display: flex;
   flex-direction: column;
-  min-height: 600px;
+  min-height: 523px;
   background: var(--blanc);
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
   border: 1px solid rgba(234, 230, 226, 0.45);
-  padding: 28px 32px 30px;
+  padding: 32px 31px 20px;
+}
+
+.create-card .field--full {
+  margin-top: 10px;
 }
 
 .roles-row {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(4, 164px);
+  gap: 16px;
 }
 
 .role-chip {
-  height: 46px;
+  height: 40px;
   border-radius: 12px;
   font-size: 14px;
   font-weight: 700;
@@ -101,22 +106,22 @@
 
 .role-chip--mint {
   background: var(--tint-mint);
-  color: #2E7D74;
+  color: #146C67;
 }
 
 .role-chip--green {
-  background: #DCF1E3;
-  color: #2F7D5B;
+  background: #E2F1E8;
+  color: #2F7D57;
 }
 
 .role-chip--lavender {
   background: var(--tint-lavender);
-  color: #5B3F86;
+  color: #6B3A75;
 }
 
 .role-chip--cream {
   background: var(--tint-cream);
-  color: #8A5A1E;
+  color: #B7791F;
 }
 
 @media (max-width: 900px) {

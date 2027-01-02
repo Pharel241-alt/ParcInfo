@@ -1,10 +1,9 @@
 .qr-page {
   flex: 1;
   display: grid;
-  grid-template-columns: 558px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: 560px minmax(0, 1fr);
+  gap: 32px;
   align-items: start;
-  margin-top: -4px;
 }
 
 .qr-card {
@@ -12,11 +11,11 @@
   border-radius: var(--radius-card);
   box-shadow: var(--shadow-card);
   border: 1px solid rgba(234, 230, 226, 0.45);
-  padding: 44px 0 40px;
+  padding: 41px 0 71px;
 }
 
 .qr-card__inner {
-  width: 358px;
+  width: 360px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
@@ -24,8 +23,8 @@
 }
 
 .qr-box {
-  width: 358px;
-  height: 358px;
+  width: 360px;
+  height: 360px;
   border-radius: 20px;
   background: var(--tint-mint);
   display: flex;
@@ -34,8 +33,9 @@
 }
 
 .qr-card__label {
-  margin-top: 28px;
-  font-size: 20px;
+  margin-top: 23px;
+  margin-left: 48px;
+  font-size: 18.5px;
   font-weight: 700;
   letter-spacing: -0.2px;
   color: var(--noir);
@@ -43,23 +43,27 @@
 }
 
 .qr-card__btn {
-  margin-top: 24px;
-  height: 44px;
+  margin-top: 35px;
+  height: 40px;
+  font-size: 13px;
   font-weight: 600;
 }
 
 .qr-card__caption {
-  margin-top: 20px;
+  margin-top: 27px;
+  margin-left: 16px;
+  align-self: flex-start;
   font-size: 12px;
   color: var(--gris);
-  text-align: center;
+  text-align: left;
 }
 
 .qr-aside {
   background: var(--violet);
   border-radius: var(--radius-card);
   color: var(--blanc);
-  padding: 24px 28px 30px;
+  padding: 34px 32px 30px;
+  min-height: 222px;
 }
 
 .qr-aside__label {
@@ -71,13 +75,13 @@
 }
 
 .qr-aside__steps {
-  margin-top: 16px;
+  margin-top: 21px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  font-size: 16px;
+  gap: 0;
+  font-size: 18px;
   font-weight: 600;
-  line-height: 1.5;
+  line-height: 22px;
   color: var(--blanc);
 }
 

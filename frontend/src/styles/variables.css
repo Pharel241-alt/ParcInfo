@@ -4,7 +4,7 @@
   --caramel-dark: #B06A3F;
   --caramel-soft: #F3E6DD;
   --noir: #1B1715;
-  --noir-soft: #2A2422;
+  --noir-soft: #2E2825;
   --fond: #F9F5F2;
   --blanc: #FFFFFF;
   --gris: #8D8580;
@@ -14,17 +14,17 @@
   --rouge-soft: #FBEAE9;
   --vert: #2F8F6B;
   --vert-soft: #E8F5F0;
-  --teal: #1E7A6E;
-  --violet: #6B3A82;
-  --prune: #9C2B5C;
-  --ambre: #C9861A;
+  --teal: #146C67;
+  --violet: #6B3A75;
+  --prune: #8A3B5E;
+  --ambre: #B7791F;
 
   /* Teintes cartes / zones */
-  --tint-mint: #DDF1EC;
-  --tint-lavender: #EDE4FB;
-  --tint-cream: #FBF1D6;
-  --tint-pink: #FBE6E4;
-  --field-bg: #FAF7F5;
+  --tint-mint: #DDF1EE;
+  --tint-lavender: #EFE3F3;
+  --tint-cream: #FBEFD5;
+  --tint-pink: #FBE3E1;
+  --field-bg: #F9F5F2;
   --thumb-bg: #F6EEE8;
 
   /* Typo */
@@ -47,7 +47,7 @@
   --sidebar-width: 224px;
   --sidebar-margin: 16px;
   --main-gap: 24px;
-  --main-right: 28px;
+  --main-right: 24px;
 }
 
 *,

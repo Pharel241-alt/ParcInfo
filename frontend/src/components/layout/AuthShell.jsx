@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
 import './auth.css'
 
-function AuthShell({ titleLines, subtitle, children }) {
+function AuthShell({ titleLines, subtitle, className = '', children }) {
   return (
-    <div className="auth">
+    <div className={`auth ${className}`}>
       <aside className="auth__panel">
         <Link to="/connexion" className="auth__brand">
           ParcInfo

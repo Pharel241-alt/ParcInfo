@@ -1,7 +1,7 @@
 .affectations {
   flex: 1;
   display: grid;
-  grid-template-columns: 517px minmax(0, 1fr);
+  grid-template-columns: 520px minmax(0, 1fr);
   gap: 24px;
   align-items: stretch;
 }
@@ -24,15 +24,15 @@
 }
 
 .affectations__fields {
-  margin-top: 22px;
+  margin-top: 14px;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 21px;
 }
 
 .affectations__submit {
-  margin-top: 40px;
-  height: 46px;
+  margin-top: 44px;
+  height: 40px;
   font-weight: 600;
 }
 
@@ -40,13 +40,14 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
+  padding-top: 12px;
 }
 
 .affect-list {
   margin-top: 16px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
 }
 
 .affect-row {
@@ -58,7 +59,7 @@
   border-radius: 16px;
   box-shadow: var(--shadow-row);
   padding: 16px 20px;
-  min-height: 76px;
+  min-height: 80px;
 }
 
 .affect-row__title {
@@ -75,6 +76,8 @@
 
 .affect-row .btn {
   flex-shrink: 0;
+  min-width: 126px;
+  height: 40px;
   padding: 0 30px;
   font-weight: 600;
 }
@@ -93,7 +96,8 @@
 }
 
 .restitution {
-  margin-top: 24px;
+  margin-top: 30px;
+  padding: 18px 24px 24px;
 }
 
 .restitution__title {
@@ -104,28 +108,29 @@
 }
 
 .restitution__grid {
-  margin-top: 20px;
+  margin-top: 10px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
 
 .restitution__obs {
-  margin-top: 22px;
+  margin-top: 20px;
 }
 
 .restitution__obs .field__control {
-  min-height: 84px;
+  min-height: 80px;
 }
 
 .restitution__actions {
-  margin-top: 26px;
+  margin-top: 32px;
   display: flex;
   justify-content: flex-end;
 }
 
 .restitution__actions .btn {
-  height: 46px;
+  min-width: 200px;
+  height: 40px;
   padding: 0 38px;
 }
 
